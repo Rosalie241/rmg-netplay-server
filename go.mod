@@ -17,6 +17,6 @@ require (
 )
 
 require (
-	github.com/go-logr/logr v1.4.3
+	github.com/go-logr/logr v1.4.4
 	go.uber.org/multierr v1.11.0 // indirect
 )
